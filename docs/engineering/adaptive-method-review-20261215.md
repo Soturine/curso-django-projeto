@@ -20,3 +20,7 @@ Before material changes inspect actual code, requirements, tests, decisions and 
 ## Research leads (recheck at adoption)
 - https://docs.djangoproject.com/en/stable/topics/testing/
 - https://agilealliance.org/glossary/atdd/
+
+## Scope-first educational qualification (NOT_RUN)
+
+README absence is a documentation limitation, not proof of a defect. Before recommending code changes, inspect actual Django settings, installed apps, URL patterns, migrations and existing tests; identify the exercise objective and supported versions. For a verified route, derive expected status/response and persisted effect from source; use a disposable database and native Django test client as appropriate. Alternate implementation is acceptable if the learning objective and documented behavior hold. Missing configuration stays BLOCKED. Do not migrate framework, invent features or introduce architecture gates merely for the course project. [Django testing overview](https://docs.djangoproject.com/en/stable/topics/testing/overview/).
